@@ -1,52 +1,107 @@
+
+<div align="center">
+
 # Aaron James
 
-Technology-driven professional focused on AI-assisted operations, digital product development, business systems and practical technical problem-solving. I build tools that simplify workflows, improve visibility and support better decisions.
+**Developer · AI Builder · Music Producer**
 
-## Interests
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=36BCF7&center=true&vCenter=true&width=520&lines=Building+things+that+solve+problems;Exploring+AI+and+automation;Turning+ideas+into+digital+products;Always+learning%2C+always+building" alt="Typing animation" />
 
-- Executive assistance, founder operations and business operations
-- AI-assisted workflows, automation and applied machine learning
-- Digital products, web applications and user-centred interfaces
-- Operations, analytics, content systems and knowledge management
+<br/>
 
-## Featured Projects
+<a href="https://linkedin.com/in/aaron-james-9703a6388">
+  <img src="https://img.shields.io/badge/LinkedIn-36BCF7?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:aaronjamesworkid@gmail.com">
+  <img src="https://img.shields.io/badge/Email-36BCF7?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://github.com/aaronjames18005">
+  <img src="https://img.shields.io/badge/GitHub-36BCF7?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-### 01. OpsScale-AI — AI-powered business and infrastructure systems
+</div>
 
-A deployment and scaling advisor prototype with a React dashboard, monitoring views, CI/CD guidance and script generation.
+<br/>
 
-- Repository: https://github.com/aaronjames18005/OpsScale-AI
-- Status: prototype
-- Live site: https://ops-scale-ai.vercel.app
+## About
 
-### 02. ConvinceSense-Update — AI, analytics and business intelligence
+I'm a B.Tech Information Technology student in New Delhi who likes turning ideas into working products. I build full-stack applications, experiment with AI and automation, and spend my off-hours producing music and DJing.
 
-A real-time multimodal conversation-analysis prototype that combines acoustic and linguistic signals into an engagement score.
+| | |
+|:---|:---|
+| **Studying** | B.Tech, Information Technology |
+| **Focus** | AI applications, automation, full-stack products |
+| **Location** | New Delhi, India |
+| **Off-screen** | Music production and DJing |
 
-- Repository: https://github.com/aaronjames18005/ConvinceSense-Update
-- Status: prototype
+<br/>
 
-### 03. style-swipe — Digital products and e-commerce
+## Currently Exploring
 
-A Vite/React product-discovery interface with swipe, cart, wishlist and profile flows.
+- **LLM Workflows** — AI-powered applications and intelligent systems
+- **Intelligent Automation** — Building workflows that reduce repetitive work
+- **Cloud & DevOps** — Scalable infrastructure and deployment
+- **Digital Products** — Turning ideas into practical, real-world applications
 
-- Repository: https://github.com/aaronjames18005/style-swipe
-- Status: prototype
+<br/>
 
-### 04. cloudmatch-ats — Recruitment and workflow systems
+## Tech Stack
 
-An AI-assisted applicant tracking prototype for resume and job matching, career roadmaps and interview support.
+<table>
+<tr>
+<td><b>Languages</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=python,js,ts&theme=dark" alt="Python, JavaScript, TypeScript"/>
+</td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&theme=dark" alt="React, Next.js, Vite, Tailwind"/>
+</td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" alt="Node.js, Express, FastAPI"/>
+</td>
+</tr>
+<tr>
+<td><b>Databases</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql&theme=dark" alt="MongoDB, PostgreSQL, MySQL"/>
+</td>
+</tr>
+<tr>
+<td><b>Infrastructure</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github&theme=dark" alt="AWS, Docker, Linux, Git, GitHub"/>
+</td>
+</tr>
+</table>
 
-- Repository: https://github.com/aaronjames18005/cloudmatch-ats
-- Status: prototype
-- Live site: https://cloudmatch-ats.vercel.app
+<br/>
 
-## Technologies
+## GitHub Activity
 
-TypeScript, React, Python, Streamlit, Vite, Tailwind CSS, Convex, Firebase, Google Gemini, scikit-learn, pandas, NumPy, Node.js and REST APIs.
+<div align="center">
 
-## Links
+<a href="https://github.com/aaronjames18005">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aaronjames18005&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
+</a>
+<a href="https://github.com/aaronjames18005">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaronjames18005&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+</a>
 
-- Portfolio: not published yet; featured work is listed above
-- LinkedIn: https://www.linkedin.com/in/aaron-james-9703a6388/
-- GitHub: https://github.com/aaronjames18005
+<br/><br/>
+<img width="65%" src="https://streak-stats.demolab.com?user=aaronjames18005&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+*Building, breaking, learning, and building again.*
+
+</div>
