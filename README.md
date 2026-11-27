@@ -1,4 +1,4 @@
-<div align="right">
+<div>
 
 # AARON JAMES
 
@@ -20,7 +20,7 @@
 
 ---
 
-<div align="right">
+<div>
 
 ## ABOUT
 
@@ -28,14 +28,12 @@ I enjoy building practical digital products that solve real problems. My work si
 
 Outside technology, I'm an independent music producer and DJ.
 
-<table align="right">
-<tr><td align="right"><b>Focus</b></td><td align="right">AI · Automation · Digital Products</td></tr>
-<tr><td align="right"><b>Development</b></td><td align="right">Full-stack · Cloud · DevOps</td></tr>
-<tr><td align="right"><b>Location</b></td><td align="right">New Delhi, India</td></tr>
-<tr><td align="right"><b>Creative</b></td><td align="right">Music Production · DJing</td></tr>
+<table>
+<tr><td><b>Focus</b></td><td>AI · Automation · Digital Products</td></tr>
+<tr><td><b>Development</b></td><td>Full-stack · Cloud · DevOps</td></tr>
+<tr><td><b>Location</b></td><td>New Delhi, India</td></tr>
+<tr><td><b>Creative</b></td><td>Music Production · DJing</td></tr>
 </table>
-
-<br clear="all"/>
 
 ## CURRENTLY EXPLORING
 
@@ -46,30 +44,28 @@ Outside technology, I'm an independent music producer and DJ.
 
 ## TECHNOLOGY
 
-<table align="right">
+<table>
 <tr>
-<td align="right"><b>Languages</b></td>
-<td align="right"><img src="https://skillicons.dev/icons?i=python,js,ts&theme=dark"/></td>
+<td><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=python,js,ts&theme=dark"/></td>
 </tr>
 <tr>
-<td align="right"><b>Frontend</b></td>
-<td align="right"><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&theme=dark"/></td>
+<td><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&theme=dark"/></td>
 </tr>
 <tr>
-<td align="right"><b>Backend</b></td>
-<td align="right"><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark"/></td>
+<td><b>Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark"/></td>
 </tr>
 <tr>
-<td align="right"><b>Databases</b></td>
-<td align="right"><img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql&theme=dark"/></td>
+<td><b>Databases</b></td>
+<td><img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql&theme=dark"/></td>
 </tr>
 <tr>
-<td align="right"><b>Infrastructure</b></td>
-<td align="right"><img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github&theme=dark"/></td>
+<td><b>Infrastructure</b></td>
+<td><img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github&theme=dark"/></td>
 </tr>
 </table>
-
-<br clear="all"/>
 
 ## GITHUB ACTIVITY
 
