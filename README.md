@@ -1,87 +1,98 @@
-<div>
+<p align="center">
+  <img src="banner.png" alt="Aaron James — Developer, AI Builder, Music Producer" width="100%"/>
+</p>
 
-# AARON JAMES
+<p align="center">
+  <img src="https://img.shields.io/badge/Developer-Software%20Engineering-39A96B?style=flat-square&labelColor=07150F" alt="Developer"/>
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Automation-39A96B?style=flat-square&labelColor=07150F" alt="AI and Automation"/>
+  <img src="https://img.shields.io/badge/Mindset-Code%20%E2%80%A2%20Build%20%E2%80%A2%20Learn-39A96B?style=flat-square&labelColor=07150F" alt="Code Build Learn"/>
+</p>
 
-**Developer · AI Builder · Music Producer**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=36BCF7&center=false&vCenter=true&width=520&lines=Building+things+that+solve+problems;Exploring+AI+and+automation;Turning+ideas+into+digital+products;Always+learning%2C+always+building" alt="Typing animation"/>
-
-<a href="https://linkedin.com/in/aaron-james-9703a6388">
-<img src="https://img.shields.io/badge/LinkedIn-36BCF7?style=flat-square&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:aaronjamesworkid@gmail.com">
-<img src="https://img.shields.io/badge/Email-36BCF7?style=flat-square&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/aaronjames18005">
-<img src="https://img.shields.io/badge/GitHub-36BCF7?style=flat-square&logo=github&logoColor=white"/>
-</a>
-
-</div>
+<p align="center">
+  <a href="https://linkedin.com/in/aaron-james-9703a6388"><img src="https://img.shields.io/badge/LinkedIn-Connect-174B32?style=flat-square&logo=linkedin&logoColor=A8C5B2&labelColor=07150F" alt="LinkedIn"/></a>
+  <a href="https://github.com/aaronjames18005?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-174B32?style=flat-square&logo=github&logoColor=A8C5B2&labelColor=07150F" alt="GitHub repositories"/></a>
+  <a href="mailto:aaronjamesworkid@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-174B32?style=flat-square&logo=gmail&logoColor=A8C5B2&labelColor=07150F" alt="Email"/></a>
+</p>
 
 ---
 
-<div>
+## ✦ About Me
 
-## ABOUT
+I'm **Aaron James**, a developer, AI builder, and music producer passionate about building technology that solves real problems.
 
-I enjoy building practical digital products that solve real problems. My work sits at the intersection of software development, AI applications, automation and product thinking.
+My interests lie at the intersection of **software engineering, artificial intelligence, automation, cloud infrastructure, and digital products**.
 
-Outside technology, I'm an independent music producer and DJ.
+I enjoy turning ideas into working software, experimenting with emerging technologies, and understanding how systems fit together.
 
-<table>
-<tr><td><b>Focus</b></td><td>AI · Automation · Digital Products</td></tr>
-<tr><td><b>Development</b></td><td>Full-stack · Cloud · DevOps</td></tr>
-<tr><td><b>Location</b></td><td>New Delhi, India</td></tr>
-<tr><td><b>Creative</b></td><td>Music Production · DJing</td></tr>
-</table>
+Outside coding, I'm an independent music producer and DJ, exploring the intersection of technology and creativity.
 
-## CURRENTLY EXPLORING
+## 🛠 Tech Stack
 
-- **LLM Workflows** — AI-powered applications and intelligent systems
-- **Intelligent Automation** — Reducing repetitive work through automation
-- **Cloud & DevOps** — Infrastructure, deployment and scalable systems
-- **Digital Products** — Turning ideas into useful products
+### Languages & Programming
 
-## TECHNOLOGY
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp&theme=dark" alt="Python, JavaScript, TypeScript, Java and C++"/>
+</p>
 
-<table>
-<tr>
-<td><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=python,js,ts&theme=dark"/></td>
-</tr>
-<tr>
-<td><b>Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&theme=dark"/></td>
-</tr>
-<tr>
-<td><b>Backend</b></td>
-<td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark"/></td>
-</tr>
-<tr>
-<td><b>Databases</b></td>
-<td><img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql&theme=dark"/></td>
-</tr>
-<tr>
-<td><b>Infrastructure</b></td>
-<td><img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github&theme=dark"/></td>
-</tr>
-</table>
+### Frontend Development
 
-## GITHUB ACTIVITY
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,html,css,tailwind&theme=dark" alt="React, Next.js, Vite, HTML, CSS and Tailwind CSS"/>
+</p>
 
-<a href="https://github.com/aaronjames18005">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aaronjames18005&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
-</a>
-<a href="https://github.com/aaronjames18005">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaronjames18005&layout=compact&theme=tokyonight&hide_border=true"/>
-</a>
+### Backend & Databases
 
-<br/><br/>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,postgres,mysql,firebase&theme=dark" alt="Node.js, Express, FastAPI, MongoDB, PostgreSQL, MySQL and Firebase"/>
+</p>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=aaronjames18005&theme=tokyonight&hide_border=true"/>
+### AI & Machine Learning
 
-<br/><br/>
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" alt="PyTorch and TensorFlow"/>
+</p>
 
-*Building, breaking, learning, and building again.*
+### Cloud & Infrastructure
 
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,githubactions&theme=dark" alt="AWS, Docker, Kubernetes, Terraform, Linux and GitHub Actions"/>
+</p>
+
+### IDEs & Developer Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,idea,git,github,postman,bash&theme=dark" alt="VS Code, IntelliJ IDEA, Git, GitHub, Postman and Bash"/>
+</p>
+
+## ☾ Currently Exploring
+
+- **AI Engineering** — Intelligent applications and LLM workflows
+- **Automation** — AI agents and workflow orchestration
+- **Cloud & DevOps** — Infrastructure, deployment and containers
+- **Software Architecture** — Scalable full-stack systems
+- **Creative Technology** — Technology, music and digital experiences
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aaronjames18005&bg_color=07150F&color=A8C5B2&line=39A96B&point=72C995&area=true&area_color=123D2A&hide_border=true&custom_title=THE%20BUILD%20LOG" alt="GitHub contribution activity graph"/>
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=aaronjames18005&show_icons=true&hide_border=true&bg_color=07150F&title_color=72C995&icon_color=39A96B&text_color=A8C5B2" alt="GitHub statistics"/>
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaronjames18005&layout=compact&hide_border=true&bg_color=07150F&title_color=72C995&text_color=A8C5B2" alt="Most used languages"/>
+</p>
+
+<sub>Statistics are generated by external services and may occasionally be unavailable.</sub>
+
+---
+
+<p align="center">
+  <strong>✦ Code · Build · Learn ✦</strong>
+  <br/>
+  <sub>Thanks for visiting my corner of GitHub.</sub>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:39A96B,45:123D2A,100:030B07&height=120&section=footer" width="100%" alt="Emerald footer"/>
+</p>
