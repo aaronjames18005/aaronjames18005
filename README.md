@@ -6,7 +6,6 @@
 **Developer · AI Builder · Music Producer**
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=36BCF7&center=true&vCenter=true&width=520&lines=Building+things+that+solve+problems;Exploring+AI+and+automation;Turning+ideas+into+digital+products;Always+learning%2C+always+building" alt="Typing animation" />
-
 <br/>
 
 <a href="https://linkedin.com/in/aaron-james-9703a6388">
