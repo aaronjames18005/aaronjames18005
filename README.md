@@ -72,10 +72,15 @@ Outside coding, I'm an independent music producer and DJ, exploring the intersec
 - **Software Architecture** — Scalable full-stack systems
 - **Creative Technology** — Technology, music and digital experiences
 
+
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aaronjames18005&bg_color=07150F&color=A8C5B2&line=39A96B&point=72C995&area=true&area_color=123D2A&hide_border=true&custom_title=THE%20BUILD%20LOG" alt="GitHub contribution activity graph"/>
+  <img
+    width="100%"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aaronjames18005&bg_color=07150F&color=A8C5B2&line=39A96B&point=72C995&area=true&area_color=123D2A&hide_border=true&custom_title=THE%20BUILD%20LOG"
+    alt="GitHub contribution activity graph"
+  />
 </p>
 
 <p align="center">
